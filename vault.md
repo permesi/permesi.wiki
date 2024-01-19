@@ -59,3 +59,7 @@ resource "vault_cert_auth_backend_role" "cert" {
   token_policies = ["agent"]
 }
 ```
+
+# Get a secret-id:
+
+    curl -s -X POST 0:8100/v1/auth/approle/role/permesi/secret-id | jq ".data.secret_id"
